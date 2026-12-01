@@ -784,6 +784,13 @@ body{overflow-x:hidden}
 .ks-glow:hover{filter:saturate(1.35) brightness(1.06)}
 @keyframes ksSpin{to{transform:rotate(360deg)}}@keyframes ksFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 @media(prefers-reduced-motion:reduce){.ks-reveal,.ks-tilt,.ks-float{animation:none!important;transition:none!important;opacity:1!important;transform:none!important;filter:none!important}}
+</style><style id="ks-photo-lower">
+/* PHOTO DIRECTION — food imagery becomes the payoff below the headline */
+.hero{min-height:112vh;display:block;padding-top:1px;background:var(--black);position:relative}
+.hero:before{content:"";position:absolute;left:6vw;right:6vw;bottom:0;height:53%;background:url("https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=2200&q=90") center/cover;z-index:0}
+.hero:after{z-index:1}
+.hero-content{z-index:2;margin:125px 0 0 10vw;position:relative}
+@media(max-width:800px){.hero{min-height:105vh}.hero:before{left:0;right:0;height:42%}.hero-content{margin:115px 7vw 0}}
 </style></head>
 
 <body>
