@@ -809,7 +809,12 @@ nav{height:78px;border-bottom:1px solid var(--line);background:#11100eea;backdro
 .gallery-section{padding:15vw 5vw}.gallery-photo{filter:saturate(.7);transition:filter .5s,transform .7s}.gallery-photo:hover{filter:saturate(1);transform:scale(.985)}
 .reservation{background:var(--cream);color:#17130f}
 @media(max-width:800px){.hero{min-height:105vh}.hero:before{left:0;right:0;height:43%}.hero-content{margin:115px 7vw 0}.menu-grid{grid-template-columns:1fr}.menu-item:nth-child(odd),.menu-item:nth-child(even){padding-left:0;padding-right:0;border-right:0}.story{grid-template-columns:1fr}}
-</style></head>
+</style><style id="ks-visibility-fix">
+/* FINAL VISIBILITY FIX — content must never depend on a missing reveal observer */
+.reveal{opacity:1!important;transform:none!important;filter:none!important;visibility:visible!important}
+@media(max-width:800px){.reveal{opacity:1!important;transform:none!important;filter:none!important}}
+</style>
+</head>
 
 <body>
 
